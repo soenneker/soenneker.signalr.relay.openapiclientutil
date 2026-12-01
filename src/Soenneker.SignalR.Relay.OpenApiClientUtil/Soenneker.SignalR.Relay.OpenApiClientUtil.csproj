@@ -47,6 +47,6 @@
     <ItemGroup>
         <PackageReference Include="Soenneker.SignalR.Relay.HttpClients" Version="11.0.2" />
         <PackageReference Include="Soenneker.SignalR.Relay.OpenApiClient" Version="11.0.4" />
-        <PackageReference Include="Soenneker.Utils.AsyncSingleton" Version="11.0.898" />
+        <PackageReference Include="Soenneker.Utils.AsyncSingleton" Version="11.0.901" />
     </ItemGroup>
 </Project>
