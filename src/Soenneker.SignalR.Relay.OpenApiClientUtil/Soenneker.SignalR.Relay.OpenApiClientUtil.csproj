@@ -46,8 +46,8 @@
 
     <ItemGroup>
         <PackageReference Include="Microsoft.Bcl.Cryptography" Version="11.0.1" />
-        <PackageReference Include="Soenneker.SignalR.Relay.HttpClients" Version="11.0.6" />
+        <PackageReference Include="Soenneker.SignalR.Relay.HttpClients" Version="11.0.7" />
         <PackageReference Include="Soenneker.SignalR.Relay.OpenApiClient" Version="11.0.7" />
-        <PackageReference Include="Soenneker.Utils.AsyncSingleton" Version="11.0.914" />
+        <PackageReference Include="Soenneker.Utils.AsyncSingleton" Version="11.0.915" />
     </ItemGroup>
 </Project>
