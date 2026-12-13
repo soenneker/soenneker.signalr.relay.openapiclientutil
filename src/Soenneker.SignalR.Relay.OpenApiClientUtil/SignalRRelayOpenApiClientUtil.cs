@@ -22,9 +22,10 @@ public sealed class SignalRRelayOpenApiClientUtil : ISignalRRelayOpenApiClientUt
 
     public SignalRRelayOpenApiClientUtil(ISignalRRelayOpenApiHttpClient httpClientUtil)
     {
-        _client = new AsyncSingleton<SignalRRelayOpenApiClient>(async token =>
+        _client = new AsyncSingleton<SignalRRelayOpenApiClient>(httpClientUtil, static async (state, token) =>
         {
-            HttpClient httpClient = await httpClientUtil.Get(token).NoSync();
+            var clientProvider = (ISignalRRelayOpenApiHttpClient)state;
+            HttpClient httpClient = await clientProvider.Get(token).NoSync();
 
             var requestAdapter = new HttpClientRequestAdapter(new AnonymousAuthenticationProvider(), httpClient: httpClient)
             {
