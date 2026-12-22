@@ -17,7 +17,7 @@
         <AssemblyName>Soenneker.SignalR.Relay.OpenApiClientUtil</AssemblyName>
         <PackageId>Soenneker.SignalR.Relay.OpenApiClientUtil</PackageId>
         <PackageTags>signalr openapiclientutil relay management openapi kiota client util singleton signalrrelayopenapiclientutil csharp dotnet c# .net</PackageTags>
-        <Copyright>Copyright Â© 2026 Jake Soenneker</Copyright>
+        <Copyright>Copyright © 2026 Jake Soenneker</Copyright>
         <Authors>Jake Soenneker</Authors>
         <Company>https://soenneker.com</Company>
         <GenerateDocumentationFile>true</GenerateDocumentationFile>
